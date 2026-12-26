@@ -1,0 +1,42 @@
+{
+  "hidden": [
+    "medhattfathy",
+    "medhattfathy.github.io"
+  ],
+  "featured": [
+    "medhat-download-manager",
+    "medhat-tv"
+  ],
+  "repos": {
+    "medhat-tv": {
+      "featured": true,
+      "description": "Medhat TV — Live TV & Matches Web App / PWA deployed on GitHub Pages.",
+      "description_ar": "Medhat TV — تطبيق ويب (PWA) لمتابعة القنوات المباشرة والمباريات على GitHub Pages.",
+      "live_url": "https://medhattfathy.github.io/medhat-tv/",
+      "topics": ["pwa", "web-app", "live-tv", "github-pages"]
+    },
+    "medhat-download-manager": {
+      "featured": true,
+      "description": "Free, open-source multi-connection download manager for Windows (1–16 streams) with yt-dlp/ffmpeg support, system tray, and Chrome/Edge MV3 browser extension.",
+      "description_ar": "مدير تحميل مجاني ومفتوح المصدر لنظام Windows (حتى 16 اتصال متوازي) بدعم yt-dlp و ffmpeg وأيقونة System Tray وإضافة Chrome/Edge.",
+      "release_url": "https://github.com/medhattfathy/medhat-download-manager/releases/tag/v1.0.0",
+      "release_tag": "v1.0.0",
+      "topics": ["python", "windows", "download-manager", "yt-dlp", "browser-extension"]
+    },
+    "Cisco-CCNA-Security-210-260-IINS": {
+      "description": "Study notes and resources for Cisco CCNA Security (210-260 IINS).",
+      "description_ar": "ملخصات ومصادر مذاكرة لشهادة Cisco CCNA Security (210-260 IINS).",
+      "topics": ["networking", "cisco", "ccna-security"]
+    },
+    "CCNA-200-301": {
+      "description": "Cisco CCNA 200-301 study materials and reference PDFs.",
+      "description_ar": "ملفات ومصادر مذاكرة لشهادة Cisco CCNA 200-301.",
+      "topics": ["networking", "cisco", "ccna"]
+    },
+    "OSCP": {
+      "description": "OSCP preparation notes covering Kali Basics and Practical Tools.",
+      "description_ar": "ملاحظات التحضير لشهادة OSCP تشمل أساسيات Kali والأدوات العملية.",
+      "topics": ["oscp", "kali-linux", "pentesting", "notes"]
+    }
+  }
+}
