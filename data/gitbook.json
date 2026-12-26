@@ -1,222 +1,300 @@
 {
-  "updated_at": "2026-12-26T21:45:00Z",
+  "updated_at": "2026-12-26T22:19:20Z",
   "source": "https://0xmedhat.gitbook.io/whoami/llms.txt",
   "pages": [
     {
       "title": "Whoami",
       "url": "https://0xmedhat.gitbook.io/whoami/whoami",
-      "summary": "Cyber Security Analyst @ Coordinates ME — InfoSec, SOC, Threat Hunting, and DFIR notes.",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "Boss Of The Soc V1",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/boss-of-the-soc-v1",
-      "summary": "Splunk BOTS v1 investigation write-up.",
-      "category": "writeups"
-    },
-    {
-      "title": "Network Hunting with Zeek & Wireshark",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/network-hunting-with-zeek-and-wireshak",
-      "summary": "Hands-on network threat hunting walkthrough using Zeek logs and Wireshark.",
-      "category": "writeups"
-    },
-    {
-      "title": "Hammered — CyberDefenders",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hammered-cyberdefenders",
-      "summary": "Digital Forensics · Log Analysis · Honeypot Apache2.",
-      "category": "writeups"
-    },
-    {
-      "title": "Hacked — CyberDefenders",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hacked-cyberdefenders",
-      "summary": "Digital Forensics · Medium · Linux FTK Disk.",
-      "category": "writeups"
-    },
-    {
-      "title": "HireMe — CyberDefenders",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hireme-cyberdefenders",
-      "summary": "Technical competency forensics challenge (TAAUSAI).",
-      "category": "writeups"
-    },
-    {
-      "title": "Sysinternals — CyberDefenders",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/sysinternals-cyberdefenders",
-      "summary": "Digital Forensics · FTK Windows Disk.",
-      "category": "writeups"
-    },
-    {
-      "title": "Hunting .NET Malware",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hunting-.net-malware",
-      "summary": "Hunting msbuild.exe execution via Sysmon logs and LOLBAS techniques.",
-      "category": "writeups"
-    },
-    {
-      "title": "Unattended — TryHackMe",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/unattended-tryhackme",
-      "summary": "Windows forensics incident investigation write-up.",
-      "category": "writeups"
-    },
-    {
-      "title": "Disgruntled — TryHackMe",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/disgruntled-tryhackme",
-      "summary": "Linux forensics incident investigation write-up.",
-      "category": "writeups"
-    },
-    {
-      "title": "RDP Cache Forensics",
-      "url": "https://0xmedhat.gitbook.io/whoami/writesup/rdp-cache-forensics",
-      "summary": "Extracting and analyzing Windows RDP bitmap cache artifacts.",
-      "category": "writeups"
-    },
-    {
-      "title": "Threat Hunting Hypothesis",
-      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-hypothesis",
-      "summary": "Structuring effective threat hunting hypotheses for proactive defense.",
-      "category": "hunting"
-    },
-    {
-      "title": "Hunting with ELK",
-      "url": "https://0xmedhat.gitbook.io/whoami/hunting-with-elk",
-      "summary": "Practical threat hunting techniques inside the ELK Stack.",
-      "category": "hunting"
-    },
-    {
-      "title": "Hunting with Splunk",
-      "url": "https://0xmedhat.gitbook.io/whoami/hunting-with-splunk",
-      "summary": "Queries and workflows for threat hunting with Splunk.",
-      "category": "hunting"
-    },
-    {
-      "title": "Use Case With ELK",
-      "url": "https://0xmedhat.gitbook.io/whoami/use-case-with-elk",
-      "summary": "Building detection use cases with Elasticsearch, Logstash, and Kibana.",
-      "category": "hunting"
-    },
-    {
-      "title": "Detect AD Attacks",
-      "url": "https://0xmedhat.gitbook.io/whoami/detect-ad-attacks",
-      "summary": "Continuously updated guide for detecting Active Directory attacks.",
-      "category": "hunting"
-    },
-    {
-      "title": "Hunt Evil",
-      "url": "https://0xmedhat.gitbook.io/whoami/hunt-evil",
-      "summary": "Core Windows process & persistence hunting reference.",
-      "category": "hunting"
-    },
-    {
-      "title": "Hunting Attacks Using ATP (Parts 1 & 2)",
-      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-series/hunting-with-atp",
-      "summary": "Threat Hunting series covering Microsoft Defender ATP.",
-      "category": "hunting"
-    },
-    {
-      "title": "Attacks & Detections SOPs (Parts 1–7)",
-      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-1",
-      "summary": "Practical SOC standard operating procedures for common attack detections.",
-      "category": "hunting"
-    },
-    {
-      "title": "MDE Advanced Hunting (KQL)",
-      "url": "https://0xmedhat.gitbook.io/whoami/working-notes/mde-advanced-hunting-kql",
-      "summary": "Working notes and queries for Microsoft Defender for Endpoint.",
-      "category": "dfir"
-    },
-    {
-      "title": "MS Sentinel Notes",
-      "url": "https://0xmedhat.gitbook.io/whoami/working-notes/ms-sentinel",
-      "summary": "Working notes on Microsoft Sentinel SIEM operations and queries.",
-      "category": "dfir"
-    },
-    {
-      "title": "KQL Reference",
-      "url": "https://0xmedhat.gitbook.io/whoami/kql",
-      "summary": "Continuously updated Kusto Query Language cheat sheet.",
-      "category": "dfir"
-    },
-    {
-      "title": "Investigating with Windows Event Logs",
-      "url": "https://0xmedhat.gitbook.io/whoami/investigating-with-windows-event-logs",
-      "summary": "Key Windows Event IDs and investigation workflows.",
-      "category": "dfir"
-    },
-    {
-      "title": "Digital Forensics",
-      "url": "https://0xmedhat.gitbook.io/whoami/digital-forensics",
-      "summary": "Digital Forensics fundamentals and methodology notes.",
-      "category": "dfir"
-    },
-    {
-      "title": "Windows Forensics Random Notes",
-      "url": "https://0xmedhat.gitbook.io/whoami/windows-forensics-random-notes",
-      "summary": "Quick Windows forensics artifacts & practical notes.",
-      "category": "dfir"
-    },
-    {
-      "title": "File System Notes",
-      "url": "https://0xmedhat.gitbook.io/whoami/file-system-notes",
-      "summary": "Reference notes on file system forensics concepts.",
-      "category": "dfir"
-    },
-    {
-      "title": "Memory Forensics Notes",
-      "url": "https://0xmedhat.gitbook.io/whoami/memory-forensics-notes",
-      "summary": "Volatility and memory analysis quick notes.",
-      "category": "dfir"
-    },
-    {
-      "title": "Random Work Notes",
-      "url": "https://0xmedhat.gitbook.io/whoami/random-notes",
-      "summary": "Day-to-day findings and references gathered during SOC work.",
-      "category": "dfir"
-    },
-    {
-      "title": "SOC Roadmap — Zero 2 Hero",
-      "url": "https://0xmedhat.gitbook.io/whoami/soc-roadmap-rooms-and-challanges-zero-2-hero",
-      "summary": "Curated rooms and challenges roadmap for aspiring SOC analysts.",
+      "title": "cyber kill chain Arabic",
+      "url": "https://0xmedhat.gitbook.io/whoami/cyber-kill-chain-arabic",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "SOC Roadmap (CAT Reloaded Team)",
-      "url": "https://0xmedhat.gitbook.io/whoami/soc-roadmap-for-cat-reloaded-team",
-      "summary": "Structured SOC learning path created for CAT Reloaded Team.",
+      "title": "Incident Response Process Arabic",
+      "url": "https://0xmedhat.gitbook.io/whoami/incident-response-process-arabic",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "SOC Interviews Guide",
-      "url": "https://0xmedhat.gitbook.io/whoami/soc-interviews",
-      "summary": "Helpful guide and questions to prepare for SOC analyst interviews.",
+      "title": "PythonScripts",
+      "url": "https://0xmedhat.gitbook.io/whoami/pythonscripts",
+      "summary": "",
       "category": "roadmaps"
     },
     {
       "title": "BTL1 Notes",
       "url": "https://0xmedhat.gitbook.io/whoami/btl1-notes",
-      "summary": "Blue Team Level 1 preparation notes.",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "CTHPv2 Prep",
+      "title": "Threat Hunting Hypothesis",
+      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-hypothesis",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Boss Of The Soc V1",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/boss-of-the-soc-v1",
+      "summary": "",
+      "category": "writeups"
+    },
+    {
+      "title": "Network Hunting with zeek & wireshak",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/network-hunting-with-zeek-and-wireshak",
+      "summary": "",
+      "category": "writeups"
+    },
+    {
+      "title": "Hammered Cyberdefenders",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hammered-cyberdefenders",
+      "summary": "Category : Digital Forensics Log Analysis Honeypot Apache2",
+      "category": "writeups"
+    },
+    {
+      "title": "Hacked Cyberdefenders",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hacked-cyberdefenders",
+      "summary": "Category : Digital Forensics  Medium \" Linux FTK Disk\"",
+      "category": "writeups"
+    },
+    {
+      "title": "HireMe CyberDefenders",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hireme-cyberdefenders",
+      "summary": "Karen is a security professional looking for a new job. A company called \"TAAUSAI\"  offered her a position and asked her to complete a couple of tasks to prove her technical competency.",
+      "category": "writeups"
+    },
+    {
+      "title": "Sysinternals cyberdefenders",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/sysinternals-cyberdefenders",
+      "summary": "Category : Digital Forensics   FTK Windows Disk",
+      "category": "writeups"
+    },
+    {
+      "title": "Hunting .Net Malware",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/hunting-.net-malware",
+      "summary": "To hunt for msbuild execution, focus on Sysmon logs where the image of the process contains \"msbuild.exe\". Msbuild is being used by attackers to compile and execute code (https://lolbas-project.github",
+      "category": "writeups"
+    },
+    {
+      "title": "Unattended TryHackMe",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/unattended-tryhackme",
+      "summary": "Use your Windows forensics knowledge to investigate an incident.",
+      "category": "writeups"
+    },
+    {
+      "title": "Disgruntled TryHackMe",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/disgruntled-tryhackme",
+      "summary": "Use your Linux forensics knowledge to investigate an incident.",
+      "category": "writeups"
+    },
+    {
+      "title": "RDP Cache Forensics",
+      "url": "https://0xmedhat.gitbook.io/whoami/writesup/rdp-cache-forensics",
+      "summary": "",
+      "category": "writeups"
+    },
+    {
+      "title": "Use Case With elk",
+      "url": "https://0xmedhat.gitbook.io/whoami/use-case-with-elk",
+      "summary": "ELK is an open source stack that consists of three applications (Elasticsearch, Logstash and Kibana)",
+      "category": "hunting"
+    },
+    {
+      "title": "Hunting with elk",
+      "url": "https://0xmedhat.gitbook.io/whoami/hunting-with-elk",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "hunting with Splunk",
+      "url": "https://0xmedhat.gitbook.io/whoami/hunting-with-splunk",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Digital Forensics",
+      "url": "https://0xmedhat.gitbook.io/whoami/digital-forensics",
+      "summary": "",
+      "category": "dfir"
+    },
+    {
+      "title": "SOC Roadmap \"Rooms and Challanges zero 2 hero \"",
+      "url": "https://0xmedhat.gitbook.io/whoami/soc-roadmap-rooms-and-challanges-zero-2-hero",
+      "summary": "",
+      "category": "roadmaps"
+    },
+    {
+      "title": "SOC Roadmap for Cat Reloaded Team",
+      "url": "https://0xmedhat.gitbook.io/whoami/soc-roadmap-for-cat-reloaded-team",
+      "summary": "",
+      "category": "roadmaps"
+    },
+    {
+      "title": "Soc Interviews",
+      "url": "https://0xmedhat.gitbook.io/whoami/soc-interviews",
+      "summary": "hopeful that will be good guide to U",
+      "category": "roadmaps"
+    },
+    {
+      "title": "Investigating with Windows  Event Logs",
+      "url": "https://0xmedhat.gitbook.io/whoami/investigating-with-windows-event-logs",
+      "summary": "",
+      "category": "dfir"
+    },
+    {
+      "title": "Detect AD attacks",
+      "url": "https://0xmedhat.gitbook.io/whoami/detect-ad-attacks",
+      "summary": "هحدثه كل فترة إن شاء الله",
+      "category": "hunting"
+    },
+    {
+      "title": "Hunt Evil",
+      "url": "https://0xmedhat.gitbook.io/whoami/hunt-evil",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "cs",
+      "url": "https://0xmedhat.gitbook.io/whoami/cs",
+      "summary": "",
+      "category": "roadmaps"
+    },
+    {
+      "title": "KQL",
+      "url": "https://0xmedhat.gitbook.io/whoami/kql",
+      "summary": "will be always updated",
+      "category": "dfir"
+    },
+    {
+      "title": "Hunting with ATP",
+      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-series/hunting-with-atp",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Hunting Attacks Using ATP part 2",
+      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-series/hunting-with-atp/hunting-attacks-using-atp-part-2",
+      "summary": "in progress",
+      "category": "hunting"
+    },
+    {
+      "title": "Hunting Attacks Using ATP part 1",
+      "url": "https://0xmedhat.gitbook.io/whoami/threat-hunting-series/hunting-with-atp/hunting-attacks-using-atp-part-1",
+      "summary": "v1 in progress",
+      "category": "hunting"
+    },
+    {
+      "title": "Introduction to Threat  Hunting",
       "url": "https://0xmedhat.gitbook.io/whoami/cthpv2-prep/introduction-to-threat-hunting",
-      "summary": "Threat Hunting & Threat Intelligence notes for CTHPv2 prep.",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Threat Hunting Terminology",
+      "url": "https://0xmedhat.gitbook.io/whoami/cthpv2-prep/threat-hunting-terminology",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Threat Intelligence",
+      "url": "https://0xmedhat.gitbook.io/whoami/cthpv2-prep/threat-intelligence",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "Cyber Kill Chain (Arabic)",
-      "url": "https://0xmedhat.gitbook.io/whoami/cyber-kill-chain-arabic",
-      "summary": "Arabic explanation of the Cyber Kill Chain framework.",
+      "title": "Practical Exercise on threat intelligence",
+      "url": "https://0xmedhat.gitbook.io/whoami/cthpv2-prep/practical-exercise-on-threat-intelligence",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "Incident Response Process (Arabic)",
-      "url": "https://0xmedhat.gitbook.io/whoami/incident-response-process-arabic",
-      "summary": "Arabic guide covering the Incident Response lifecycle.",
+      "title": "part 1",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-1",
+      "summary": "some of SOPs",
+      "category": "hunting"
+    },
+    {
+      "title": "part 2",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-2",
+      "summary": "some of SOPs",
+      "category": "hunting"
+    },
+    {
+      "title": "part 3",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-3",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Part 4",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-4",
+      "summary": "Some of SOPs",
+      "category": "hunting"
+    },
+    {
+      "title": "Part 5",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-5",
+      "summary": "Some",
+      "category": "hunting"
+    },
+    {
+      "title": "Part 6",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-6",
+      "summary": "Some of SOPs",
+      "category": "hunting"
+    },
+    {
+      "title": "Part 7",
+      "url": "https://0xmedhat.gitbook.io/whoami/attacks-and-detections/part-7",
+      "summary": "",
+      "category": "hunting"
+    },
+    {
+      "title": "Random Notes",
+      "url": "https://0xmedhat.gitbook.io/whoami/random-notes",
+      "summary": "anythingggg searhed with them in my wooooork , will be always updated",
+      "category": "dfir"
+    },
+    {
+      "title": "Windows forensics Random Notes",
+      "url": "https://0xmedhat.gitbook.io/whoami/windows-forensics-random-notes",
+      "summary": "نوتس عشوائية",
+      "category": "dfir"
+    },
+    {
+      "title": "File System Notes",
+      "url": "https://0xmedhat.gitbook.io/whoami/file-system-notes",
+      "summary": "random notes",
+      "category": "dfir"
+    },
+    {
+      "title": "Memory forensics Notes",
+      "url": "https://0xmedhat.gitbook.io/whoami/memory-forensics-notes",
+      "summary": "randommmmmm",
+      "category": "dfir"
+    },
+    {
+      "title": "working notes",
+      "url": "https://0xmedhat.gitbook.io/whoami/working-notes",
+      "summary": "",
       "category": "roadmaps"
     },
     {
-      "title": "Python Scripts",
-      "url": "https://0xmedhat.gitbook.io/whoami/pythonscripts",
-      "summary": "Handy Python scripts for cybersecurity & automation tasks.",
-      "category": "roadmaps"
+      "title": "MS SENTINEL",
+      "url": "https://0xmedhat.gitbook.io/whoami/working-notes/ms-sentinel",
+      "summary": "",
+      "category": "dfir"
+    },
+    {
+      "title": "MDE Advanced Hunting (KQL)",
+      "url": "https://0xmedhat.gitbook.io/whoami/working-notes/mde-advanced-hunting-kql",
+      "summary": "",
+      "category": "hunting"
     }
   ]
 }

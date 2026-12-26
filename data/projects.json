@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:45:00Z",
+  "updated_at": "2026-12-26T22:19:20Z",
   "user": "medhattfathy",
   "repos": [
     {
@@ -7,7 +7,12 @@
       "html_url": "https://github.com/medhattfathy/medhat-tv",
       "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
       "language": "JavaScript",
-      "topics": ["pwa", "web-app", "live-tv", "github-pages"],
+      "topics": [
+        "pwa",
+        "web-app",
+        "live-tv",
+        "github-pages"
+      ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
@@ -15,7 +20,7 @@
       "has_pages": true,
       "pages_url": "https://medhattfathy.github.io/medhat-tv/",
       "homepage": "",
-      "pushed_at": "2026-12-26T21:22:50Z",
+      "pushed_at": "2026-12-26T21:42:41Z",
       "release_url": "",
       "release_tag": ""
     },
@@ -24,7 +29,13 @@
       "html_url": "https://github.com/medhattfathy/medhat-download-manager",
       "description": "Free, open-source multi-connection download manager for Windows with yt-dlp/ffmpeg support, system tray, and Chrome/Edge browser extension.",
       "language": "Python",
-      "topics": ["python", "windows", "download-manager", "yt-dlp", "browser-extension"],
+      "topics": [
+        "python",
+        "windows",
+        "download-manager",
+        "yt-dlp",
+        "browser-extension"
+      ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
@@ -41,7 +52,11 @@
       "html_url": "https://github.com/medhattfathy/Cisco-CCNA-Security-210-260-IINS",
       "description": "Cisco CCNA Security 210-260 IINS",
       "language": "",
-      "topics": ["networking", "cisco", "ccna-security"],
+      "topics": [
+        "networking",
+        "cisco",
+        "ccna-security"
+      ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
@@ -58,7 +73,11 @@
       "html_url": "https://github.com/medhattfathy/CCNA-200-301",
       "description": "",
       "language": "",
-      "topics": ["networking", "cisco", "ccna"],
+      "topics": [
+        "networking",
+        "cisco",
+        "ccna"
+      ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
@@ -75,7 +94,12 @@
       "html_url": "https://github.com/medhattfathy/OSCP",
       "description": "",
       "language": "",
-      "topics": ["oscp", "kali-linux", "pentesting", "notes"],
+      "topics": [
+        "oscp",
+        "kali-linux",
+        "pentesting",
+        "notes"
+      ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
@@ -125,7 +149,7 @@
       "name": "awesome-lists",
       "html_url": "https://github.com/medhattfathy/awesome-lists",
       "description": "Security lists for SOC detections",
-      "language": "PowerShell",
+      "language": "",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
@@ -176,7 +200,7 @@
       "name": "awesome-ctf",
       "html_url": "https://github.com/medhattfathy/awesome-ctf",
       "description": "A curated list of CTF frameworks, libraries, resources and softwares",
-      "language": "JavaScript",
+      "language": "",
       "topics": [],
       "stargazers_count": 1,
       "forks_count": 0,
@@ -226,7 +250,7 @@
     {
       "name": "awesome-cybersecurity-blueteam",
       "html_url": "https://github.com/medhattfathy/awesome-cybersecurity-blueteam",
-      "description": "A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
+      "description": ":computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
       "language": "",
       "topics": [],
       "stargazers_count": 0,
@@ -244,7 +268,7 @@
       "name": "CyberThreatHunting",
       "html_url": "https://github.com/medhattfathy/CyberThreatHunting",
       "description": "A collection of resources for Threat Hunters - Sponsored by Falcon Guard",
-      "language": "Python",
+      "language": "",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
