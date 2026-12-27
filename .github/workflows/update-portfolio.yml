@@ -2,8 +2,8 @@ name: Sync Projects & GitBook
 
 on:
   schedule:
-    # Runs daily at 06:00 UTC to keep data/projects.json and data/gitbook.json fresh
-    - cron: "0 6 * * *"
+    # Runs every hour to keep data/projects.json (including releases) and data/gitbook.json fresh
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
