@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-27T21:35:20Z",
+  "updated_at": "2026-12-27T22:21:19Z",
   "user": "medhattfathy",
   "repos": [
+    {
+      "name": "soc-interactive-labs",
+      "html_url": "https://github.com/medhattfathy/soc-interactive-labs",
+      "description": "Interactive browser-based SOC Threat Hunting Labs for MDE (KQL) & CrowdStrike Falcon (Event Search) — 4,311 raw events, live query engines, 20 guided EN/AR challenges.",
+      "language": "JavaScript",
+      "topics": [
+        "blue-team",
+        "crowdstrike",
+        "cybersecurity",
+        "dfir",
+        "github-pages",
+        "interactive-lab",
+        "kql",
+        "mde",
+        "soc",
+        "threat-hunting"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "pages_url": "https://medhattfathy.github.io/soc-interactive-labs/",
+      "homepage": "https://medhattfathy.github.io/soc-interactive-labs/",
+      "pushed_at": "2026-12-27T22:20:19Z",
+      "release_url": "",
+      "release_tag": ""
+    },
     {
       "name": "soc-writeups",
       "html_url": "https://github.com/medhattfathy/soc-writeups",
@@ -26,7 +54,7 @@
       "has_pages": false,
       "pages_url": "",
       "homepage": "",
-      "pushed_at": "2026-12-27T21:32:25Z",
+      "pushed_at": "2026-12-27T21:45:20Z",
       "release_url": "",
       "release_tag": ""
     },
@@ -54,7 +82,7 @@
       "has_pages": false,
       "pages_url": "",
       "homepage": "",
-      "pushed_at": "2026-12-27T21:08:20Z",
+      "pushed_at": "2026-12-27T21:45:11Z",
       "release_url": "",
       "release_tag": ""
     },
@@ -82,29 +110,7 @@
       "has_pages": false,
       "pages_url": "",
       "homepage": "",
-      "pushed_at": "2026-12-27T20:41:40Z",
-      "release_url": "",
-      "release_tag": ""
-    },
-    {
-      "name": "medhat-tv",
-      "html_url": "https://github.com/medhattfathy/medhat-tv",
-      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
-      "language": "JavaScript",
-      "topics": [
-        "pwa",
-        "web-app",
-        "live-tv",
-        "github-pages"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "has_pages": true,
-      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
-      "homepage": "",
-      "pushed_at": "2026-12-27T20:18:33Z",
+      "pushed_at": "2026-12-27T21:44:39Z",
       "release_url": "",
       "release_tag": ""
     },
@@ -132,7 +138,29 @@
       "has_pages": false,
       "pages_url": "",
       "homepage": "",
-      "pushed_at": "2026-12-27T20:04:16Z",
+      "pushed_at": "2026-12-27T21:44:28Z",
+      "release_url": "",
+      "release_tag": ""
+    },
+    {
+      "name": "medhat-tv",
+      "html_url": "https://github.com/medhattfathy/medhat-tv",
+      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
+      "language": "JavaScript",
+      "topics": [
+        "pwa",
+        "web-app",
+        "live-tv",
+        "github-pages"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
+      "homepage": "",
+      "pushed_at": "2026-12-27T20:18:33Z",
       "release_url": "",
       "release_tag": ""
     },
