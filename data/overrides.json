@@ -4,13 +4,30 @@
     "medhattfathy.github.io"
   ],
   "featured": [
+    "soc-interactive-labs",
     "soc-detections-lab",
     "win-live-triage",
     "soc-timeline-builder",
+    "soc-writeups",
     "medhat-download-manager",
     "medhat-tv"
   ],
   "repos": {
+    "soc-interactive-labs": {
+      "featured": true,
+      "description": "Live browser-based SOC Threat Hunting Labs — 4,311 raw events across MDE (KQL) & CrowdStrike Falcon (Event Search) with real in-browser query engines, 20 guided EN/AR challenges, and Raw JSON inspector.",
+      "description_ar": "منصة لابات Threat Hunting تفاعلية على المتصفح — 4,311 لوج خام عبر MDE (KQL) و CrowdStrike Falcon مع محركات كويري شغالة و 20 سؤال عملي (EN/AR) وفحص Raw JSON.",
+      "live_url": "https://medhattfathy.github.io/soc-interactive-labs/",
+      "topics": [
+        "soc",
+        "threat-hunting",
+        "kql",
+        "mde",
+        "crowdstrike",
+        "interactive-lab",
+        "github-pages"
+      ]
+    },
     "soc-detections-lab": {
       "featured": true,
       "description": "Detection-as-Code lab for Tier-less SOC — 60 curated rules across MDE/Sentinel (KQL), CrowdStrike Falcon (Event Search), FortiSIEM, Microsoft Cloud, and pure Sigma exports with CI validation.",
@@ -49,6 +66,20 @@
         "timeline",
         "ioc-extractor",
         "incident-response"
+      ]
+    },
+    "soc-writeups": {
+      "featured": true,
+      "description": "Illustrated Tier-less SOC & DFIR case studies covering ClickFix/Win+R and Microsoft Cloud compromise chains (Entra ID / M365 / Azure) with KQL, CrowdStrike Falcon, and FortiSIEM walkthroughs.",
+      "description_ar": "مقالات وتحقيقات SOC & DFIR مصوّرة تشرح ClickFix وسلسلة اختراق Microsoft Cloud (Entra ID / M365 / Azure) بتفصيل عملي على MDE و Falcon و FortiSIEM.",
+      "topics": [
+        "soc",
+        "dfir",
+        "writeups",
+        "kql",
+        "crowdstrike",
+        "entra-id",
+        "m365"
       ]
     },
     "medhat-tv": {
