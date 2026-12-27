@@ -9,8 +9,8 @@ GitBook Whoami & Notes: **https://0xmedhat.gitbook.io/whoami**
 
 - **Bilingual UI (EN / AR)** with automatic LTR/RTL switching and **Dark / Light** theme toggle.
 - **Automatic Project Sync (Two Layers)**:
-  1. **Live GitHub API refresh** on page load (cached in `localStorage` for 15 minutes + manual refresh button) — any new **public** repo you create appears automatically right away.
-  2. **Scheduled GitHub Actions workflow** (`.github/workflows/update-portfolio.yml`) running daily at `06:00 UTC` (and on manual `workflow_dispatch`) to update `data/projects.json` (including GitHub Pages live links & latest release tags) and `data/gitbook.json` from `https://0xmedhat.gitbook.io/whoami/llms.txt`.
+  1. **Live GitHub API refresh** on page load (cached in `localStorage` for 1 minute with `no-store` + manual refresh button) — any new **public** repo you create appears automatically right away.
+  2. **Scheduled GitHub Actions workflow** (`.github/workflows/update-portfolio.yml`) running hourly (`0 * * * *`, and on manual `workflow_dispatch`) to update `data/projects.json` (including GitHub Pages live links & latest release tags) and `data/gitbook.json` from `https://0xmedhat.gitbook.io/whoami/llms.txt`.
 - **Clean separation** between **Original Projects** and **Curated / Forked Resources**, with instant search and dynamic language filter chips.
 - **Zero private repo exposure** — only public GitHub repositories are ever synced or displayed.
 
