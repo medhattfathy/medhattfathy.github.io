@@ -5,41 +5,103 @@
   ],
   "featured": [
     "soc-detections-lab",
+    "win-live-triage",
+    "soc-timeline-builder",
     "medhat-download-manager",
     "medhat-tv"
   ],
   "repos": {
     "soc-detections-lab": {
       "featured": true,
-      "description_ar": "معمل Detection-as-Code لـ Tier-less SOC يشمل قواعد KQL (MDE) و CrowdStrike Falcon (Event Search) و FortiSIEM و Sigma."
+      "description": "Detection-as-Code lab for Tier-less SOC — 60 curated rules across MDE/Sentinel (KQL), CrowdStrike Falcon (Event Search), FortiSIEM, Microsoft Cloud, and pure Sigma exports with CI validation.",
+      "description_ar": "معمل Detection-as-Code لـ Tier-less SOC يضم 60 رول عبر MDE/Sentinel (KQL) و CrowdStrike Falcon (Event Search) و FortiSIEM و Microsoft Cloud مع exports لـ Sigma و CI تلقائي.",
+      "topics": [
+        "soc",
+        "detection-as-code",
+        "kql",
+        "crowdstrike",
+        "fortisiem",
+        "sigma",
+        "mde"
+      ]
+    },
+    "win-live-triage": {
+      "featured": true,
+      "description": "Read-only, zero-dependency Windows Live Triage collector (PowerShell) with 18 collectors (processes, network, persistence, browser & PS history, prefetch, web logs), HTML report, and SHA-256 manifest.",
+      "description_ar": "أداة PowerShell Read-Only لجمع أدلة Windows Live Triage (18 Collector: العمليات، الشبكة، Persistence، تاريخ المتصفح و PowerShell، Prefetch، ولوجات الويب) مع تقرير HTML و SHA-256.",
+      "topics": [
+        "powershell",
+        "dfir",
+        "incident-response",
+        "soc",
+        "windows",
+        "triage"
+      ]
+    },
+    "soc-timeline-builder": {
+      "featured": true,
+      "description": "Zero-dependency Python DFIR Multi-Artifact Timeline Builder — merges win-live-triage, IIS/Apache/Nginx web logs, MDE, CrowdStrike Falcon, FortiSIEM & EZTools into UTC CSV/JSONL/HTML + defanged IOCs & summary.md.",
+      "description_ar": "أداة Python لدمج أدلة win-live-triage ولوجات IIS/Apache/Nginx وتصديرات MDE و CrowdStrike و FortiSIEM و EZTools في Timeline زمني موحّد (UTC) مع تقرير HTML تفاعلي و IOCs.",
+      "topics": [
+        "python",
+        "dfir",
+        "soc",
+        "timeline",
+        "ioc-extractor",
+        "incident-response"
+      ]
     },
     "medhat-tv": {
       "featured": true,
       "description": "Medhat TV — Live TV & Matches Web App / PWA deployed on GitHub Pages.",
       "description_ar": "Medhat TV — تطبيق ويب (PWA) لمتابعة القنوات المباشرة والمباريات على GitHub Pages.",
       "live_url": "https://medhattfathy.github.io/medhat-tv/",
-      "topics": ["pwa", "web-app", "live-tv", "github-pages"]
+      "topics": [
+        "pwa",
+        "web-app",
+        "live-tv",
+        "github-pages"
+      ]
     },
     "medhat-download-manager": {
       "featured": true,
       "description": "Free, open-source multi-connection download manager for Windows (1–16 streams) with yt-dlp/ffmpeg support, system tray, and Chrome/Edge MV3 browser extension.",
       "description_ar": "مدير تحميل مجاني ومفتوح المصدر لنظام Windows (حتى 16 اتصال متوازي) بدعم yt-dlp و ffmpeg وأيقونة System Tray وإضافة Chrome/Edge.",
-      "topics": ["python", "windows", "download-manager", "yt-dlp", "browser-extension"]
+      "topics": [
+        "python",
+        "windows",
+        "download-manager",
+        "yt-dlp",
+        "browser-extension"
+      ]
     },
     "Cisco-CCNA-Security-210-260-IINS": {
       "description": "Study notes and resources for Cisco CCNA Security (210-260 IINS).",
       "description_ar": "ملخصات ومصادر مذاكرة لشهادة Cisco CCNA Security (210-260 IINS).",
-      "topics": ["networking", "cisco", "ccna-security"]
+      "topics": [
+        "networking",
+        "cisco",
+        "ccna-security"
+      ]
     },
     "CCNA-200-301": {
       "description": "Cisco CCNA 200-301 study materials and reference PDFs.",
       "description_ar": "ملفات ومصادر مذاكرة لشهادة Cisco CCNA 200-301.",
-      "topics": ["networking", "cisco", "ccna"]
+      "topics": [
+        "networking",
+        "cisco",
+        "ccna"
+      ]
     },
     "OSCP": {
       "description": "OSCP preparation notes covering Kali Basics and Practical Tools.",
       "description_ar": "ملاحظات التحضير لشهادة OSCP تشمل أساسيات Kali والأدوات العملية.",
-      "topics": ["oscp", "kali-linux", "pentesting", "notes"]
+      "topics": [
+        "oscp",
+        "kali-linux",
+        "pentesting",
+        "notes"
+      ]
     }
   }
 }
