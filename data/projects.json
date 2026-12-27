@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-27T12:49:31Z",
+  "updated_at": "2026-12-27T20:31:09Z",
   "user": "medhattfathy",
   "repos": [
+    {
+      "name": "medhat-tv",
+      "html_url": "https://github.com/medhattfathy/medhat-tv",
+      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
+      "language": "JavaScript",
+      "topics": [
+        "pwa",
+        "web-app",
+        "live-tv",
+        "github-pages"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
+      "homepage": "",
+      "pushed_at": "2026-12-27T20:18:33Z",
+      "release_url": "",
+      "release_tag": ""
+    },
+    {
+      "name": "soc-detections-lab",
+      "html_url": "https://github.com/medhattfathy/soc-detections-lab",
+      "description": "Detection-as-Code lab for Tier-less SOC across MDE (KQL), CrowdStrike Falcon (Event Search), FortiSIEM, and Sigma.",
+      "language": "Python",
+      "topics": [
+        "blue-team",
+        "crowdstrike",
+        "detection-as-code",
+        "detection-engineering",
+        "fortisiem",
+        "kql",
+        "mde",
+        "sigma",
+        "soc",
+        "threat-hunting"
+      ],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "pages_url": "",
+      "homepage": "",
+      "pushed_at": "2026-12-27T20:04:16Z",
+      "release_url": "",
+      "release_tag": ""
+    },
     {
       "name": "medhat-download-manager",
       "html_url": "https://github.com/medhattfathy/medhat-download-manager",
@@ -21,31 +71,9 @@
       "has_pages": false,
       "pages_url": "",
       "homepage": "",
-      "pushed_at": "2026-12-26T22:46:30Z",
-      "release_url": "https://github.com/medhattfathy/medhat-download-manager/releases/tag/v1.0.0",
-      "release_tag": "v1.0.0"
-    },
-    {
-      "name": "medhat-tv",
-      "html_url": "https://github.com/medhattfathy/medhat-tv",
-      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
-      "language": "JavaScript",
-      "topics": [
-        "pwa",
-        "web-app",
-        "live-tv",
-        "github-pages"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "has_pages": true,
-      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
-      "homepage": "",
-      "pushed_at": "2026-12-26T21:42:41Z",
-      "release_url": "",
-      "release_tag": ""
+      "pushed_at": "2026-12-27T19:56:06Z",
+      "release_url": "https://github.com/medhattfathy/medhat-download-manager/releases/tag/v1.0.1",
+      "release_tag": "v1.0.1"
     },
     {
       "name": "Cisco-CCNA-Security-210-260-IINS",
