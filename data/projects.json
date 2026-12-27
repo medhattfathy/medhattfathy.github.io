@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-27T21:17:17Z",
+  "updated_at": "2026-12-27T21:35:20Z",
   "user": "medhattfathy",
   "repos": [
+    {
+      "name": "soc-writeups",
+      "html_url": "https://github.com/medhattfathy/soc-writeups",
+      "description": "Illustrated Tier-less SOC & DFIR case studies covering ClickFix, Microsoft Cloud (Entra ID / M365 / Azure), MDE KQL, CrowdStrike Falcon, and FortiSIEM.",
+      "language": "",
+      "topics": [
+        "blue-team",
+        "crowdstrike",
+        "dfir",
+        "entra-id",
+        "fortisiem",
+        "kql",
+        "m365",
+        "soc",
+        "threat-hunting",
+        "writeups"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "pages_url": "",
+      "homepage": "",
+      "pushed_at": "2026-12-27T21:32:25Z",
+      "release_url": "",
+      "release_tag": ""
+    },
     {
       "name": "soc-timeline-builder",
       "html_url": "https://github.com/medhattfathy/soc-timeline-builder",
