@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-26T22:19:20Z",
+  "updated_at": "2026-12-27T12:49:31Z",
   "user": "medhattfathy",
   "repos": [
+    {
+      "name": "medhat-download-manager",
+      "html_url": "https://github.com/medhattfathy/medhat-download-manager",
+      "description": "Free, open-source multi-connection download manager for Windows with yt-dlp/ffmpeg support, system tray, and Chrome/Edge browser extension.",
+      "language": "Python",
+      "topics": [
+        "python",
+        "windows",
+        "download-manager",
+        "yt-dlp",
+        "browser-extension"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "pages_url": "",
+      "homepage": "",
+      "pushed_at": "2026-12-26T22:46:30Z",
+      "release_url": "https://github.com/medhattfathy/medhat-download-manager/releases/tag/v1.0.0",
+      "release_tag": "v1.0.0"
+    },
     {
       "name": "medhat-tv",
       "html_url": "https://github.com/medhattfathy/medhat-tv",
@@ -23,29 +46,6 @@
       "pushed_at": "2026-12-26T21:42:41Z",
       "release_url": "",
       "release_tag": ""
-    },
-    {
-      "name": "medhat-download-manager",
-      "html_url": "https://github.com/medhattfathy/medhat-download-manager",
-      "description": "Free, open-source multi-connection download manager for Windows with yt-dlp/ffmpeg support, system tray, and Chrome/Edge browser extension.",
-      "language": "Python",
-      "topics": [
-        "python",
-        "windows",
-        "download-manager",
-        "yt-dlp",
-        "browser-extension"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "has_pages": false,
-      "pages_url": "",
-      "homepage": "",
-      "pushed_at": "2026-12-26T13:22:01Z",
-      "release_url": "https://github.com/medhattfathy/medhat-download-manager/releases/tag/v1.0.0",
-      "release_tag": "v1.0.0"
     },
     {
       "name": "Cisco-CCNA-Security-210-260-IINS",
