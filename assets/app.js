@@ -1,7 +1,7 @@
 (() => {
   const GITHUB_USER = "medhattfathy";
-  const CACHE_KEY = "0xmedhat_repos_cache_v1";
-  const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
+  const CACHE_KEY = "0xmedhat_repos_cache_v2";
+  const CACHE_TTL_MS = 60 * 1000; // 1 minute
 
   const LANG_COLORS = {
     Python: "#3572A5",
@@ -55,7 +55,7 @@
         "Building clean, practical Python scripts, Windows desktop apps, browser extensions, and progressive web apps shipped via GitHub Releases & Pages.",
       projects_title: "Projects & Repositories",
       projects_desc:
-        "Automatically updated whenever a new public repository is pushed to GitHub — powered by a daily GitHub Actions sync plus live API refresh.",
+        "Automatically updated whenever a new public repository is pushed to GitHub — synced hourly by GitHub Actions plus live API refresh.",
       tab_original: "Original Projects",
       tab_curated: "Curated / Forks",
       tab_all: "All",
@@ -122,7 +122,7 @@
         "تطوير سكربتات Python وتطبيقات Windows وإضافات متصفح وتطبيقات ويب عملية منشورة عبر GitHub Releases و GitHub Pages.",
       projects_title: "المشاريع والمستودعات",
       projects_desc:
-        "بتتحدث تلقائياً مع أي مشروع عام جديد أعمله على GitHub — من خلال GitHub Actions يومياً بالإضافة لتحديث مباشر من GitHub API.",
+        "بتتحدث تلقائياً مع أي مشروع عام جديد أعمله على GitHub — من خلال GitHub Actions كل ساعة بالإضافة لتحديث مباشر من GitHub API.",
       tab_original: "مشاريعي الخاصة",
       tab_curated: "مصادر مجمعة",
       tab_all: "الكل",
@@ -257,8 +257,8 @@
       prev.pages_url ||
       "";
     const liveUrl = ov.live_url || homepage || pagesUrl || "";
-    const releaseUrl = ov.release_url || raw.release_url || prev.release_url || "";
-    const releaseTag = ov.release_tag || raw.release_tag || prev.release_tag || "";
+    const releaseUrl = raw.release_url || prev.release_url || ov.release_url || "";
+    const releaseTag = raw.release_tag || prev.release_tag || ov.release_tag || "";
 
     return {
       name: raw.name,
@@ -551,7 +551,10 @@
     try {
       const res = await fetch(
         `https://api.github.com/users/${GITHUB_USER}/repos?per_page=100&sort=pushed`,
-        { headers: { Accept: "application/vnd.github+json" } }
+        {
+          cache: "no-store",
+          headers: { Accept: "application/vnd.github+json" },
+        }
       );
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const liveRepos = await res.json();
