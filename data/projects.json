@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T22:21:19Z",
+  "updated_at": "2026-12-28T00:24:49Z",
   "user": "medhattfathy",
   "repos": [
     {
       "name": "soc-interactive-labs",
       "html_url": "https://github.com/medhattfathy/soc-interactive-labs",
-      "description": "Interactive browser-based SOC Threat Hunting Labs for MDE (KQL) & CrowdStrike Falcon (Event Search) — 4,311 raw events, live query engines, 20 guided EN/AR challenges.",
-      "language": "JavaScript",
+      "description": "Interactive browser-based SOC Threat Hunting Labs: MDE (KQL), CrowdStrike Falcon & Expert CVE Web Server Compromise — 9,134 full-schema raw events, 34 guided EN/AR challenges.",
+      "language": "Python",
       "topics": [
         "blue-team",
         "crowdstrike",
@@ -26,7 +26,7 @@
       "has_pages": true,
       "pages_url": "https://medhattfathy.github.io/soc-interactive-labs/",
       "homepage": "https://medhattfathy.github.io/soc-interactive-labs/",
-      "pushed_at": "2026-12-27T22:20:19Z",
+      "pushed_at": "2026-12-27T23:13:13Z",
       "release_url": "",
       "release_tag": ""
     },
