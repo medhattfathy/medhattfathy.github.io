@@ -1,33 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:19:10Z",
+  "updated_at": "2026-12-29T18:25:28Z",
   "user": "medhattfathy",
   "repos": [
     {
-      "name": "medhat-tv",
-      "html_url": "https://github.com/medhattfathy/medhat-tv",
-      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
+      "name": "soc-morning-brief",
+      "html_url": "https://github.com/medhattfathy/soc-morning-brief",
+      "description": "Automated SOC Morning Brief — 37 official security news, CISA KEV, vendor PSIRT & DFIR feeds (hourly site updates, daily 06:00 Cairo email, EN + Egyptian Arabic toggle).",
       "language": "JavaScript",
       "topics": [
-        "pwa",
-        "web-app",
-        "live-tv",
-        "github-pages"
+        "cisa-kev",
+        "cve",
+        "cybersecurity",
+        "dfir",
+        "github-pages",
+        "soc",
+        "threat-intelligence"
       ],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
       "archived": false,
       "has_pages": true,
-      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
-      "homepage": "",
-      "pushed_at": "2026-12-28T18:10:17Z",
+      "pages_url": "https://medhattfathy.github.io/soc-morning-brief/",
+      "homepage": "https://medhattfathy.github.io/soc-morning-brief/",
+      "pushed_at": "2026-12-29T15:42:52Z",
       "release_url": "",
       "release_tag": ""
     },
     {
       "name": "soc-interactive-labs",
       "html_url": "https://github.com/medhattfathy/soc-interactive-labs",
-      "description": "Interactive browser-based SOC Threat Hunting Labs: MDE (KQL), CrowdStrike Falcon & Expert CVE Web Server Compromise — 9,134 full-schema raw events, 34 guided EN/AR challenges.",
+      "description": "Interactive browser-based SOC Threat Hunting Labs: MDE (KQL), CrowdStrike Falcon & Expert CVE Web Server Compromise — 13,824 full-schema raw events, 31 schemas, 50 guided EN/AR challenges.",
       "language": "Python",
       "topics": [
         "blue-team",
@@ -48,7 +51,29 @@
       "has_pages": true,
       "pages_url": "https://medhattfathy.github.io/soc-interactive-labs/",
       "homepage": "https://medhattfathy.github.io/soc-interactive-labs/",
-      "pushed_at": "2026-12-28T05:54:40Z",
+      "pushed_at": "2026-12-29T10:41:47Z",
+      "release_url": "",
+      "release_tag": ""
+    },
+    {
+      "name": "medhat-tv",
+      "html_url": "https://github.com/medhattfathy/medhat-tv",
+      "description": "Medhat TV Live TV & Matches Web App / PWA (GitHub Pages)",
+      "language": "JavaScript",
+      "topics": [
+        "pwa",
+        "web-app",
+        "live-tv",
+        "github-pages"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "pages_url": "https://medhattfathy.github.io/medhat-tv/",
+      "homepage": "",
+      "pushed_at": "2026-12-28T18:10:17Z",
       "release_url": "",
       "release_tag": ""
     },
